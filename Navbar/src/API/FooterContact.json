@@ -1,0 +1,21 @@
+[
+    {
+        "icon": "MdPlace",
+        "title": "find us",
+        "details": "Panipat Haryana"
+    }
+    ,
+    
+    {
+        "icon": "IoCallSharp",
+        "title": "Call us",
+        "details": "1800-555-555"
+    }
+    ,
+    {
+        "icon": "TbMailPlus",
+        "title": "Mail us",
+        "details": "Hydrarecker@gmail.com"
+    }
+    
+]

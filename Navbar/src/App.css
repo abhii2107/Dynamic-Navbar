@@ -65,6 +65,7 @@ nav ul{
     display: none;
 }
 
+
 /* media queries */
 @media screen and (max-width:998px) {
     .menu-web{
@@ -97,5 +98,92 @@ nav ul{
         & li:last-child{
             margin-bottom: 1.2rem;
         }
+    }
+}
+
+
+/* =======================
+   FOOTER SECTION
+======================= */
+
+.footer-section {
+    background-color: #d4e6f1;
+    padding: 4.8rem 0;
+    margin-top: 6.4rem;
+    box-shadow: rgba(33, 35, 38, 0.08) 0px -10px 10px -10px;
+}
+
+.footer-section .container {
+    height: auto;
+}
+
+/* grid utilities (reused) */
+.grid-three-cols {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3.2rem;
+    align-items: center;
+}
+
+/* =======================
+   FOOTER CONTACT CARD
+======================= */
+
+.footer-contact {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    background-color: #ffffff;
+    padding: 2.4rem;
+    border-radius: 0.8rem;
+    box-shadow: rgba(0, 0, 0, 0.08) 0px 4px 12px;
+    transition: all 0.3s ease;
+}
+
+.footer-contact:hover {
+    transform: translateY(-4px);
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 8px 20px;
+}
+
+/* =======================
+   ICON STYLING
+======================= */
+
+.footer-contact .icon {
+    font-size: 2.8rem;
+    color: #2e86c1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =======================
+   TEXT STYLING
+======================= */
+
+.footer-contact-text p:first-child {
+    font-weight: 600;
+    font-size: 1.8rem;
+    color: #000;
+}
+
+.footer-contact-text p:last-child {
+    font-size: 1.6rem;
+    color: #555;
+    margin-top: 0.4rem;
+}
+
+/* =======================
+   RESPONSIVE DESIGN
+======================= */
+
+@media screen and (max-width: 998px) {
+    .grid-three-cols {
+        grid-template-columns: 1fr;
+        gap: 2.4rem;
+    }
+
+    .footer-contact {
+        justify-content: center;
+        text-align: center;
     }
 }
